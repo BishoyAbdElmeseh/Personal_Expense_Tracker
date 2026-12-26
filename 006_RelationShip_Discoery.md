@@ -624,3 +624,5 @@ The following points require further business clarification:
 The direct relationship between USER_ACCOUNT and AUDIT_LOG is identified through User_ID.
 
 However, the meaning of User_ID and the overall audit scope still require final business approval.
+
+![Relationship_And_Cardinality_And_Participation](/Images/Relationship_And_Cardinality_And_Participation.svg)
