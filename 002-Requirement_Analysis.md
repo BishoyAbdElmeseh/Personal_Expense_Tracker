@@ -3196,3 +3196,5 @@ Some business scenarios may require additional clarification to determine the ex
 All business requirements and related decisions shall be clearly defined before finalizing the database design, ensuring that the technical implementation accurately reflects the intended business behavior.
 
 ----
+
+![Entity_And_Attribute_Discovery](/Images/Entity_And_Attribute_Discovery.svg)
