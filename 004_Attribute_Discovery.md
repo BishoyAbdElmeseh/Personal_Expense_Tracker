@@ -123,3 +123,5 @@ All 58 attributes are classified as Simple Attributes because each attribute sto
 No Multi-valued Attributes have been identified in the current Version 1.0 scope.
 
 Calculated values such as Total_Expenses, Remaining_Budget, Net_Financial_Flow, and budget status are not included as stored attributes because they are calculated dynamically from existing data.
+
+![Entity_And_Attribute_Discovery](/Images/Entity_And_Attribute_Discovery.svg)
